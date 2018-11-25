@@ -12,4 +12,4 @@ currently , 4 java based annotations provided
 
 after a test complete , the runtime analyzer will create a topology for the test.
 
-
+![topology](https://github.com/kettlescott/WebDriverAPM/blob/master/topology.PNG)
