@@ -16,4 +16,4 @@ after a test complete , the runtime analyzer will create a topology for the test
 
 The  test topology shows the request/response time switching from one page to another .
 
-
+Also, from the topology you can visualize a test and measure your test performance or performance of AUT
