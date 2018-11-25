@@ -11,8 +11,8 @@ currently , 4 java based annotations provided
 **@TracePage** will trace page objects creation
 
 after a test complete , the runtime analyzer will create a topology for the test.
-![topology](https://github.com/kettlescott/WebDriverAPM/blob/master/topology.PNG)
-<img src="hhttps://github.com/kettlescott/WebDriverAPM/blob/master/topology.PNG" width="48">
+![topology](https://github.com/kettlescott/WebDriverAPM/blob/master/topology.PNG =250x)
+
 
 The  test topology shows the request/response time switching from one page to another .
 
