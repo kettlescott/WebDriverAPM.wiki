@@ -7,7 +7,7 @@ currently , 4 java based annotations provided
 **@TraceTestNGBeforeAgent** will trace testNG @BeforeMethod
 
 **@TraceTestNGAfterAgent** will trace testNG  @AfterMethod
-  ********
+
 **@TracePage** will trace page objects creation
 
 after a test complete , the runtime analyzer will create a topology for the test.
