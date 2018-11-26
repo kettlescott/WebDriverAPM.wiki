@@ -15,6 +15,7 @@ after a test complete , the test analyzer service will create a topology for the
 
 The  test topology shows the request/response time switching from one page to another .
 
-![](https://github.com/kettlescott/WebDriverAPM/blob/master/statistics.png)
+
+<a href="url"><img src="https://github.com/kettlescott/WebDriverAPM/blob/master/statistics.png" align="left" height="800" width="600" ></a>
 
 Also, from the topology you can visualize a test and measure your test performance or performance of AUT
