@@ -35,7 +35,7 @@ The system has two components.
 
 ## Agent 
 
-the agent we developed is an annotation based agent which is able to collect runtime information of Webdriver , then later send to an analyzer which is able to generate a topology for a Webdriver test.
+the agent we developed is an annotation based agent which is able to collect runtime information of Webdriver , then later send to an analyzer which is able to generate a topology graph for a Webdriver test.
 
 currently , 4 java based annotations provided
 
@@ -56,6 +56,7 @@ The  test topology shows the request/response time switching from one page to an
 
 ![](https://github.com/kettlescott/WebDriverAPM/blob/master/statistics.png)
 
+We give every a test a time threshold and one of the operation consume more than our predefined threshold then the color of the edge is changed to red 
 Also, from the topology you can visualize a test and measure your test performance or performance of AUT
 
 ## Test Topology
