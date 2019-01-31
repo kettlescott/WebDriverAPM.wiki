@@ -25,7 +25,7 @@ I also developed a Directed Graph Similarity Algorithm based on GED (Graph Edit 
 1. We can identify duplicate tests 
 2. We can merge two similar tests into on test.
 
-We actually can do more than above two points if we automation tests similarities.
+We actually can benefit more than above two points if know we automation tests similarities.
 
 
 
