@@ -1,6 +1,6 @@
 ## Problems we are facing
 
-We were told that managers are not happy with our performance of our UI automation suite , they want us optimize the whole suite and make it run fast. 
+We were told that managers are not happy with the performance of our UI automation suite , they wanted us to optimize the current suite and made it run fast. 
 
 We actually realized the issue and we found as the suite is getting bigger and bigger , it requires more time to run.
 
