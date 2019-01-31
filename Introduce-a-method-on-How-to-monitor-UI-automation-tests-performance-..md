@@ -56,7 +56,13 @@ The  test topology shows the request/response time switching from one page to an
 
 ![](https://github.com/kettlescott/WebDriverAPM/blob/master/statistics.png)
 
-We give every a test a time threshold and one of the operation consume more than our predefined threshold then the color of the edge is changed to red 
+**We give every a test a time threshold and one of the operation consume more than our predefined threshold then the color of the edge is changed to red **
+
+**When an edge's color is red , it indicate there are some potential performance issues happening .**
+
+**The dashed line shows that there is a Strongly Connected Component in the topology , if we can remove these Strongly **
+**Connected Component then we can highly improve the efficiency of a test**
+
 Also, from the topology you can visualize a test and measure your test performance or performance of AUT
 
 ## Test Topology
