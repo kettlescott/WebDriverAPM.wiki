@@ -79,6 +79,13 @@ Because a automation test is mapped to a Weighted Directed Graph , then finding 
 
 We developed a Directed Graph Similarity Algorithm based on GED (Graph Edit Distance). with the help of the algorithm , we can easily identify the similarities of two automation scripts .
 
+## What benefits we have acquired through the System.
+
+We have been using the System for a while and found some tests performance issue based on test topology graphs. 
+
+We also found heaps of test which have similar test steps .
+
+Our test suite now become smaller and robust .
  
 
 
