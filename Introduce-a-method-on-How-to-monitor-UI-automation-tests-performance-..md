@@ -55,7 +55,7 @@ The  test topology shows the request/response time switching from one page to an
 
 ![](https://github.com/kettlescott/WebDriverAPM/blob/master/statistics.png)
 
-We give every test a time based threshold value and if one of operations of an automation test consume more than our predefined threshold value, then the color of the edge will be changed to red
+We give every test a time based threshold value and if one of operations of an automation test consume time cost more than our predefined threshold value, then the color of the edge will be changed to red
 
 When an edge's color is red , it indicates there are some potential performance issues happening.
 
