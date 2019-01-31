@@ -34,7 +34,7 @@ The system has two components.
 
 ## Agent 
 
-The agent we developed is an annotation based agent which is able to collect runtime information of Webdriver , then later send to an analyzer to generate a topology graph for a UI automation test.
+The agent we developed is an annotation based agent which is able to collect runtime information of Webdriver , then later send to an analyzer to generate a topology graph for an UI automation test.
 
 currently , 4 java based annotations provided
 
