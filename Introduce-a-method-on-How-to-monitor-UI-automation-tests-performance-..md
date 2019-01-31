@@ -29,9 +29,9 @@ We found three main reasons for our suite's slowness.
 
 The system has two components.
 
-1.Agent 
+1. Agent 
 
-2.Analyzer 
+2. Analyzer 
 
 ## Agent 
 
