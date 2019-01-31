@@ -63,7 +63,6 @@ When an edge's color is red , it indicates there are some potential performance 
 The dashed line shows that there is a Strongly Connected Component in the topology , if we can remove these Strongly 
 Connected Component then we can highly improve the efficiency of a test
 
-Also, from the topology you can visualize a test and measure your test performance or performance of AUT
 
 ## Test Topology
  A test topology is actually a Weighted Directed Graph and cost is the request/response time switching from one page to another page 
