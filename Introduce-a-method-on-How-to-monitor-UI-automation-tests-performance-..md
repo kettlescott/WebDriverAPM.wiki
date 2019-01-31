@@ -48,7 +48,7 @@ currently , 4 java based annotations provided
 
 ## Analyzer
 
-After a test completed ,the information collected from our agent will be sent to the test analyzer service which will create a topology for the test.
+After a test completed ,the information collected from our agent will be sent to an analyzer server which will create a topology for the test.
 ![](https://github.com/kettlescott/WebDriverAPM/blob/master/testTopology.png)
 
 The  test topology shows the request/response time switching from one page to another page .
