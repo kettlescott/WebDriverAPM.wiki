@@ -25,7 +25,7 @@ We found three main reasons for our suite's slowness.
 
 
 ## How we resolve the problems ?
- We design a Automation Performance Monitor System which is able to monitor our automation tests performance and find similarities between tests.
+ We have designed a Automation Performance Monitor System which is able to monitor our automation tests performance and find similarities between tests.
 
 The system has two components.
 
@@ -35,7 +35,7 @@ The system has two components.
 
 ## Agent 
 
-the agent we developed is an annotation based agent which is able to collect runtime information of Webdriver , then later send to an analyzer which is able to generate a topology graph for a Webdriver test.
+The agent we developed is an annotation based agent which is able to collect runtime information of Webdriver , then later send to an analyzer which is able to generate a topology graph for a Webdriver test.
 
 currently , 4 java based annotations provided
 
@@ -56,7 +56,7 @@ The  test topology shows the request/response time switching from one page to an
 
 ![](https://github.com/kettlescott/WebDriverAPM/blob/master/statistics.png)
 
-We give every a test a time based threshold and if one of the operations of an automation test consume more than our predefined threshold then the color of the edge will be changed to red
+We give every test a time based threshold value and if one of the operations of an automation test consume more than our predefined threshold value, then the color of the edge will be changed to red
 
 When an edge's color is red , it indicates there are some potential performance issues happening.
 
