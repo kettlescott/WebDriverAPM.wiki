@@ -71,7 +71,7 @@ Connected Component then we can highly improve the efficiency of a test
 ## Why we need to know similarities of two automation scripts ?
 1. We can identify and remove duplicated automation tests. 
 2. We can merge two similar automation tests into one test.
-We actually can benefit more than above two points if we know similarities of two automation tests.
+We actually can benefit more if we know similarities of two automation tests.
 
 ## How to find similarities between two automation scripts ? 
 Because a automation test is mapped to a Weighted Directed Graph , then finding similarities will become finding similarities between two Weighted Directed Graphs .
