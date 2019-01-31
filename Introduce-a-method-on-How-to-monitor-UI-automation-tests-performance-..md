@@ -10,7 +10,16 @@ Unfortunately, managers were still not happy with the solution and wanted us to 
 
 We finally decided to analyze each individual test and tried to find out bottlenecks . 
 
-## Reasons for these problems
+## Reasons for these problem
+We found three main reasons for our suite's slowness.
+
+1. An automation test is slow, this is due to data structures /algorithms / synchronization strategies our test developers 
+   selected.
+2. Application under test has performance issues. we found some tests are already optimized but still have 
+   performance problems . However, after we manually check the AUT and we found the application we test is not salable and 
+   has performance issues .
+3. Duplicated / Similar tests found, we found some tests ' steps are pretty similar because of our business logic, if we 
+   could remove or merge some tests, then our test suite would become smaller.   
 
 ## How we resolve the problems ?
 
