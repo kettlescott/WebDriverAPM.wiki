@@ -15,14 +15,22 @@ We found three main reasons for our suite's slowness.
 
 1. An automation test is slow, this is due to data structures /algorithms / synchronization strategies our test developers 
    selected.
+
 2. Application under test has performance issues. we found some tests are already optimized but still have 
    performance problems . However, after we manually check the AUT and we found the application we test is not salable and 
    has performance issues .
+
 3. Duplicated / Similar tests found, we found some tests ' steps are pretty similar because of our business logic, if we 
    could remove or merge some tests, then our test suite would become smaller.   
 
-## How we resolve the problems ?
 
+## How we resolve the problems ?
+ We design a Automation Performance Monitor System which is able to monitor our automation tests performance and find similarities between tests.
+
+The system has two parts.
+1.Agent 
+
+2.Analyzer 
 
 ## Agent 
 
