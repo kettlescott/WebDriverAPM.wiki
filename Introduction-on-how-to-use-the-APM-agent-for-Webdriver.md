@@ -18,3 +18,13 @@ The  test topology shows the request/response time switching from one page to an
 ![](https://github.com/kettlescott/WebDriverAPM/blob/master/statistics.png)
 
 Also, from the topology you can visualize a test and measure your test performance or performance of AUT
+
+I also developed a Directed Graph Similarity Algorithm based on GED (Graph Edit Distance). with the help of the algorithm , we can easily identify the similarities of two automation scripts .
+
+## Why we need to know similarities of two automation scripts ?
+1. We can identify duplicate tests 
+2. We can merge two similar tests into on test.
+and more...
+
+all in all, it helps us to make the automation suite smaller !
+
