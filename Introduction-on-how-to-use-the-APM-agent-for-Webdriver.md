@@ -24,7 +24,8 @@ I also developed a Directed Graph Similarity Algorithm based on GED (Graph Edit 
 ## Why we need to know similarities of two automation scripts ?
 1. We can identify duplicate tests 
 2. We can merge two similar tests into on test.
-and more...
 
-all in all, it helps us to make the automation suite smaller !
+We actually can do more than above two points if we automation tests similarities.
+
+
 
