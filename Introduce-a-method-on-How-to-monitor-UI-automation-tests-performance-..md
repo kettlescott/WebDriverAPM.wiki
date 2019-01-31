@@ -27,7 +27,8 @@ We found three main reasons for our suite's slowness.
 ## How we resolve the problems ?
  We design a Automation Performance Monitor System which is able to monitor our automation tests performance and find similarities between tests.
 
-The system has two parts.
+The system has two components.
+
 1.Agent 
 
 2.Analyzer 
