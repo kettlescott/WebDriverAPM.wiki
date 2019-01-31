@@ -19,7 +19,7 @@ We found three main reasons for our suite's slowness.
 2. Application under test has performance issues. we found some tests were already optimized but still have 
    performance problems . However, after we manually check our AUT and we found out the application we test is not salable and  has performance issues .
 
-3. Duplicated / Similar tests found, we found some tests ' steps are pretty similar because of our business logic, if we 
+3. Duplicated / Similar tests found, we found some tests ' steps are pretty similar, if we 
    could remove or merge some tests, then our test suite would become smaller.   
 
 
