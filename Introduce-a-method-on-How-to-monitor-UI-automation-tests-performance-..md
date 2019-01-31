@@ -6,7 +6,7 @@ We actually realized the issue and we found as the suite is getting bigger and b
 
 The the solution we were using is to distribute tests to different remote workers by leveraging Docker + Selenium Hub.
 
-Unfortunately, managers were still not happy with the solution and wanted us to design a better solution .
+Unfortunately, managers were still not happy with the solution and wanted us to design a better solution for the problem .
 
 We finally decided to analyze each individual test and tried to find out bottlenecks . 
 
