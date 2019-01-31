@@ -4,7 +4,7 @@
 ## How we resolve the problems ?
 
 
-## Agents 
+## Agent 
 
 the agent we developed is an annotation based agent which is able to collect runtime information of Webdriver , then later send to an analyzer which is able to generate a topology for a Webdriver test.
 
@@ -17,6 +17,8 @@ currently , 4 java based annotations provided
 **@TraceTestNGAfterAgent** will trace testNG  @AfterMethod
 
 **@TracePage** will trace page objects creation
+
+## Analyzer
 
 after a test complete , the test analyzer service will create a topology for the test.
 ![](https://github.com/kettlescott/WebDriverAPM/blob/master/testTopology.png)
