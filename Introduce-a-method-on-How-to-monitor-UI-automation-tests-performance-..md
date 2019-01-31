@@ -84,7 +84,7 @@ We have been using the System for a while and found some tests performance issue
 
 We also found heaps of test which have similar test steps .
 
-Our test suite becomes smaller and robust. The most significant improvement is it require less time to complete after we remove the issues identified by our Monitor System.
+Our test suite becomes smaller and robust. The most significant improvement is it requires less time to complete after we remove the issues identified by our Monitor System.
  
 
 
