@@ -1,5 +1,15 @@
 ## Problems we are facing
 
+We were told that managers are not happy with our performance of our UI automation suite , they want us optimize the whole suite and make it run fast. 
+
+We actually realized the issue and we found as the suite is getting bigger and bigger , it requires more time to run.
+
+The the solution we were using is to distribute tests to different remote workers by leveraging Docker + Selenium Hub.
+
+Unfortunately, managers were still not happy with the solution and wanted us to design a better solution .
+
+We finally decided to analyze each individual test and tried to find out bottlenecks . 
+
 ## Reasons for these problems
 
 ## How we resolve the problems ?
