@@ -2,7 +2,7 @@
 
 We were told that managers are not happy with the performance of our UI automation suite , they wanted us to optimize the current suite and made it run fast. 
 
-We actually realized the issue and we found as the suite is getting bigger and bigger , it requires more time to run.
+We actually realized the issue and we found as the suite is getting bigger and bigger , it do requires more time to complete.
 
 The the solution we were using is to distribute tests to different remote workers by leveraging Docker + Selenium Hub.
 
