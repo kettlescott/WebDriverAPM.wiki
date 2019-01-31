@@ -13,19 +13,28 @@ currently , 4 java based annotations provided
 after a test complete , the test analyzer service will create a topology for the test.
 ![](https://github.com/kettlescott/WebDriverAPM/blob/master/testTopology.png)
 
-The  test topology shows the request/response time switching from one page to another .
+The  test topology shows the request/response time switching from one page to another page .
 
 ![](https://github.com/kettlescott/WebDriverAPM/blob/master/statistics.png)
 
 Also, from the topology you can visualize a test and measure your test performance or performance of AUT
 
-I also developed a Directed Graph Similarity Algorithm based on GED (Graph Edit Distance). with the help of the algorithm , we can easily identify the similarities of two automation scripts .
+## Test Topology
+ A test topology is actually a Weighted Directed Graph and cost is the request/response time switching from one page to another page 
+
 
 ## Why we need to know similarities of two automation scripts ?
 1. We can identify duplicate tests 
 2. We can merge two similar tests into on test.
+We actually can benefit more than above two points if we know  automation tests similarities.
 
-We actually can benefit more than above two points if know we automation tests similarities.
+## How to find similarities between two automation scripts ? 
+Because a automation test is mapped to a Weighted Directed Graph , then finding similarities will become finding similarities between two Weighted Directed Graphs .
+
+We developed a Directed Graph Similarity Algorithm based on GED (Graph Edit Distance). with the help of the algorithm , we can easily identify the similarities of two automation scripts .
+
+
+
 
 
 
