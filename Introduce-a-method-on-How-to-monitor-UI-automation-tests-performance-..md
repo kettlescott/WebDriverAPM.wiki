@@ -87,6 +87,7 @@ We have been using the System for a while and found some tests performance issue
 
 We also found heaps of test which have similar test steps .
 
+By removing/merging similar tests , the total number of our tests have been decreased by 20% and total runtime has been decreased by 30%.
 
 
 
