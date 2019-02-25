@@ -80,6 +80,14 @@ We developed a Directed Graph Similarity Algorithm based on GED (Graph Edit Dist
 
 You can find code from here [GraphEditDistance](https://github.com/kettlescott/GraphEditDistance/tree/master/src/main/java/com/automation)
 
+## Grouping Tests into different Business Groups based on GED.
+For every single test graph, we will treat it as a singer component in a 
+undirected graph, we will need to group different test graphs based on their GED values.
+By building an adjacency matrix /adjacency list, we can find all connected components in an undirected graph. 
+
+
+
+
 
 ## What benefits we have acquired through the System.
 
